@@ -14,14 +14,25 @@ mvn compile
 java -cp target/classes org.learn.strings.StringTest
 ```
 
-## Packages (`src/main/java/org/learn`)
+## Layout (`src/main/java/org/learn`)
 
-| Package | Contents |
+Every topic package has the same two sub-packages, as in `stream`:
+
+- `questions`: problem statement, example input/expected output and a stub to implement (stubs return `null`/`0`, so they compile and run but give no real answer).
+- `answers`: working solutions, including alternative approaches named after the approach (e.g. `MinimumSalaryBruteForce`).
+
+| Package | Topics |
 |---|---|
-| `dsa` | `FirstUniqueTransaction` (+ `LinkedHashMap` variant), `LongestNonRepeatingTransactionSequence`, `MinimumSalary` (+ brute-force variant), `ShortestPathBetweenAllAccounts` (Floyd–Warshall) |
-| `strings` | `StringTest` (string pool / `intern`), `MessageFiltering` (+ `StringBuilder` variant) |
-| `concurrency` | `Concurrency` (odd/even printing with `ReentrantLock`), `EvenOddProblem`, `Basic` (`ConcurrentHashMap`) |
-| `collections` | Mutable keys in `HashMap` (`MutableKeyInHashMap`, `MutableKeyPutAndGet`, `Emp`), `TopNWithPriorityQueue` |
-| `stream` | Stream API revision: `questions` (exercises) and `answers` (solutions), using `StreamItem` |
+| `dsa` | first unique transaction (+ `LinkedHashMap` variant), longest non-repeating sequence, minimum salary (+ brute force), shortest paths (Floyd-Warshall) |
+| `strings` | string pool / `intern` demo (`StringTest`), message filtering (+ `StringBuilder` variant) |
+| `concurrency` | odd/even printing with `ReentrantLock` and with wait/notify, `ConcurrentHashMap` demo |
+| `collections` | mutable keys in `HashMap`, smallest-N with `PriorityQueue` |
+| `stream` | Stream API revision, levels 1-3 |
 
-Alternative solutions to the same problem live in separate classes named after the approach, e.g. `MinimumSalaryBruteForce`.
+## Tests
+
+```bash
+mvn test
+```
+
+JUnit 5 tests mirror the `answers` packages under `src/test/java`. Demo classes with only a `main` are tested by capturing `System.out` (`org.learn.testutil.Console`). The `stream` package does not have tests yet.
