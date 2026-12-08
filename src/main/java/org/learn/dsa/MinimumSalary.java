@@ -26,7 +26,7 @@ public class MinimumSalary {
     public static final int END_YEAR = 2100;
     public static final int TOTAL_MONTHS = (END_YEAR - START_YEAR + 1) * 12;
 
-    private static long findMinimumSalary(String[] A, String[] B, int[] C) {
+    static long findMinimumSalary(String[] A, String[] B, int[] C) {
         long[] diff = new long[TOTAL_MONTHS];
         int n = A.length;
         int firstMonth = TOTAL_MONTHS;

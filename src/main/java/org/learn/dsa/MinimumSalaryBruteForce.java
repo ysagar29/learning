@@ -5,7 +5,7 @@ import static org.learn.dsa.MinimumSalary.TOTAL_MONTHS;
 /** Brute-force version of {@link MinimumSalary}: fills every month of every expense, O(n * months). */
 public class MinimumSalaryBruteForce {
 
-    private static long findMinimumSalary(String[] A, String[] B, int[] C) {
+    static long findMinimumSalary(String[] A, String[] B, int[] C) {
         long[] expenses = new long[TOTAL_MONTHS];
         int n = A.length;
         int firstMonth = TOTAL_MONTHS;
