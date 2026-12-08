@@ -35,4 +35,4 @@ Every topic package has the same two sub-packages, as in `stream`:
 mvn test
 ```
 
-JUnit 5 tests mirror the `answers` packages under `src/test/java`. Demo classes with only a `main` are tested by capturing `System.out` (`org.learn.testutil.Console`). The `stream` package does not have tests yet.
+JUnit 5 tests mirror the `answers` packages under `src/test/java`. Demo classes with only a `main` are tested by capturing `System.out` (`org.learn.testutil.Console`).
