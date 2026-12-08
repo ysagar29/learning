@@ -1,4 +1,4 @@
-package org.learn.stream.revision.answers;
+package org.learn.stream.answers;
 
 import java.util.Comparator;
 import java.util.List;

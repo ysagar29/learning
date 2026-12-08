@@ -1,4 +1,4 @@
-package org.learn.stream.revision.answers;
+package org.learn.stream.answers;
 
 import org.learn.stream.StreamItem;
 
