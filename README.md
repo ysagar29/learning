@@ -28,6 +28,7 @@ Every topic package has the same two sub-packages, as in `stream`:
 | `concurrency` | odd/even printing with `ReentrantLock` and with wait/notify, `ConcurrentHashMap` demo |
 | `collections` | mutable keys in `HashMap`, smallest-N with `PriorityQueue` |
 | `stream` | Stream API revision, levels 1-3 |
+| `leetcode` | 23 favourite LeetCode problems (Two Sum, LRU Cache, Number of Islands, Cheapest Flights Within K Stops, ...), one class per problem named after its title; the class comment has the problem number, difficulty, link and topics |
 
 ## Tests
 
